@@ -43,6 +43,22 @@
     background: var(--color-leaf);
     color: var(--color-forest);
   }
+  /* Touch screens: holding a finger down (e.g. painting the trail) should not select/copy text.
+     Form fields stay selectable. Desktop keeps normal text selection. */
+  @media (pointer: coarse) {
+    body {
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    input,
+    textarea,
+    select {
+      -webkit-user-select: text;
+      user-select: text;
+    }
+  }
   :focus-visible {
     outline: 3px solid var(--color-primary);
     outline-offset: 3px;
