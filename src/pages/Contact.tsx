@@ -48,6 +48,24 @@ export default function Contact() {
           <a href={waLink()} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 font-bold text-forest">
             Chat on WhatsApp
           </a>
+          <dl className="mt-6 grid gap-2 text-lg">
+            <div className="flex gap-2">
+              <dt className="font-bold text-forest">WhatsApp:</dt>
+              <dd>
+                <a href={waLink()} target="_blank" rel="noreferrer" className="text-primary underline-offset-4 hover:underline">
+                  {site.phone}
+                </a>
+              </dd>
+            </div>
+            <div className="flex gap-2">
+              <dt className="font-bold text-forest">Email:</dt>
+              <dd>
+                <a href={`mailto:${site.email}`} className="text-primary underline-offset-4 hover:underline">
+                  {site.email}
+                </a>
+              </dd>
+            </div>
+          </dl>
         </Reveal>
 
         <Reveal delay={0.1}>

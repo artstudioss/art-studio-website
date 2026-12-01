@@ -159,7 +159,7 @@ function Footer() {
         </nav>
         <div className="space-y-2">
           <a href={waLink()} target="_blank" rel="noreferrer" className="block hover:text-paper">
-            WhatsApp us
+            WhatsApp: {site.phone}
           </a>
           {site.email && (
             <a href={`mailto:${site.email}`} className="block hover:text-paper">

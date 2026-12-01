@@ -1,12 +1,13 @@
 // All site copy lives here (from the client's handwritten pages, grammar-corrected).
 // Edit text here, not in components.
 
-// TODO(client): studio name, WhatsApp number, email, Instagram, city.
+// TODO(client): studio name, Instagram, city. (WhatsApp + email from client, 1 Dec 2026)
 export const site = {
   name: 'Shashwathi Art Studio', // placeholder until client confirms the studio name
   teacher: 'Shashwathi N C',
-  whatsapp: '910000000000', // placeholder: country code + number, digits only
-  email: '',
+  whatsapp: '919845628201', // +91 98456 28201, digits only for wa.me
+  phone: '+91 98456 28201',
+  email: 'shashwathinc@gmail.com',
   instagram: '',
   tagline: 'Online art classes for kids, teens & adults',
 }
@@ -100,12 +101,18 @@ export const artworks: { slug: string; title: string; medium: Medium; w: number;
   { slug: 'sunrise-river-watercolour', title: 'Sunrise over the river', medium: 'Painting', w: 1132, h: 1600 },
   { slug: 'autumn-trees-oil-pastel', title: 'Autumn road', medium: 'Oil pastels', w: 1600, h: 1086 },
   { slug: 'lake-cottage-oil-pastel', title: 'Cottage by the lake', medium: 'Oil pastels', w: 1600, h: 1160 },
+  { slug: 'magnolia-vase-colour-pencil', title: 'Magnolias in a vase', medium: 'Colour pencils', w: 968, h: 1308 },
+  { slug: 'owl-pencil-shading', title: 'Wise owl', medium: 'Pencil shading', w: 1228, h: 1600 },
+  { slug: 'butterfly-meadow-colour-pencil', title: 'Butterfly meadow', medium: 'Colour pencils', w: 996, h: 1369 },
+  { slug: 'pagoda-blossoms-pencil-shading', title: 'Pagoda in blossom', medium: 'Pencil shading', w: 966, h: 1341 },
+  { slug: 'garden-bridge-colour-pencil', title: 'Garden bridge', medium: 'Colour pencils', w: 981, h: 1351 },
+  { slug: 'tulips-pencil-shading', title: 'Tulips in glass', medium: 'Pencil shading', w: 1435, h: 1036 },
 ]
 export const art = (slug: string, w: 800 | 1600 = 800) => `/art/${slug}-${w}.webp`
 
 export const learn: { medium: Medium; text: string; art?: string }[] = [
-  { medium: 'Pencil shading', text: 'Light, shadow, texture and form — the foundation of every drawing.' },
-  { medium: 'Colour pencils', text: 'Layering, blending and burnishing for rich, detailed colour.' },
+  { medium: 'Pencil shading', text: 'Light, shadow, texture and form — the foundation of every drawing.', art: 'owl-pencil-shading' },
+  { medium: 'Colour pencils', text: 'Layering, blending and burnishing for rich, detailed colour.', art: 'butterfly-meadow-colour-pencil' },
   { medium: 'Oil pastels', text: 'Bold strokes, smooth blends and vibrant landscapes.', art: 'lake-cottage-oil-pastel' },
   { medium: 'Painting', text: 'Washes, mixing and brushwork to bring colourful scenes to life.', art: 'deer-watercolour' },
 ]

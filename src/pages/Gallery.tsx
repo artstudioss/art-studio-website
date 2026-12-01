@@ -26,7 +26,7 @@ export default function Gallery() {
     <>
       <title>{`Gallery — ${site.name}`}</title>
       <PageHero eyebrow="Gallery" title="Every artwork is special" paint={['special']}>
-        Paintings and oil pastels by {site.teacher}. Student artwork coming soon.
+        Paintings, oil pastels, pencil shading and colour pencil work by {site.teacher}. Student artwork coming soon.
       </PageHero>
 
       <section className="mx-auto max-w-6xl px-5 py-16">
