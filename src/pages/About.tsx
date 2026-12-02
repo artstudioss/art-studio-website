@@ -3,7 +3,6 @@ import { Art, CtaBand, PageHero, Reveal } from '../components/ui'
 
 export default function About() {
   const [deer, sunrise] = artworks
-  const magnolia = artworks.find((a) => a.slug === 'magnolia-vase-colour-pencil')!
   return (
     <>
       <title>{`About the Teacher — ${site.name}`}</title>
@@ -13,7 +12,7 @@ export default function About() {
         <Reveal>
           {/* TODO(client): swap for the teacher's photo when she sends one */}
           <figure className="sticky top-28">
-            <Art slug={magnolia.slug} alt={`${magnolia.title}, colour pencil drawing by ${site.teacher}`} w={magnolia.w} h={magnolia.h} className="aspect-[4/5] w-full rounded-3xl border-8 border-white object-cover shadow-xl" />
+            <img src="/art/brushes.webp" alt="A row of paint brushes on a wooden table" width={600} height={750} className="aspect-[4/5] w-full rounded-3xl border-8 border-white object-cover shadow-xl" />
             <figcaption className="mt-4 text-center">
               <span className="block font-hand text-3xl text-primary">{site.teacher}</span>
               Art Educator
