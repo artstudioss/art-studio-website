@@ -3,6 +3,7 @@ import { Art, CtaBand, PageHero, Reveal } from '../components/ui'
 
 export default function About() {
   const [deer, sunrise] = artworks
+  const magnolia = artworks.find((a) => a.slug === 'magnolia-vase-colour-pencil')!
   return (
     <>
       <title>{`About the Teacher — ${site.name}`}</title>
@@ -10,16 +11,14 @@ export default function About() {
 
       <section className="mx-auto grid max-w-6xl gap-12 px-5 py-20 md:grid-cols-[1fr_1.3fr]">
         <Reveal>
-          {/* TODO(client): replace with the teacher's photo */}
-          <div className="sticky top-28">
-            <div className="grid aspect-[4/5] place-items-center rounded-3xl bg-sage">
-              <div className="text-center">
-                <span className="font-display text-7xl font-extrabold text-forest">SN</span>
-                <p className="mt-2 font-hand text-2xl text-primary">{site.teacher}</p>
-                <p className="text-sm">Art Educator</p>
-              </div>
-            </div>
-          </div>
+          {/* TODO(client): swap for the teacher's photo when she sends one */}
+          <figure className="sticky top-28">
+            <Art slug={magnolia.slug} alt={`${magnolia.title}, colour pencil drawing by ${site.teacher}`} w={magnolia.w} h={magnolia.h} className="aspect-[4/5] w-full rounded-3xl border-8 border-white object-cover shadow-xl" />
+            <figcaption className="mt-4 text-center">
+              <span className="block font-hand text-3xl text-primary">{site.teacher}</span>
+              Art Educator
+            </figcaption>
+          </figure>
         </Reveal>
         <div className="space-y-6 text-lg leading-relaxed">
           {about.paragraphs.map((p, i) => (
