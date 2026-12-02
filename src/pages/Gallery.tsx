@@ -44,7 +44,7 @@ export default function Gallery() {
           ))}
         </div>
 
-        <motion.ul layout className="mt-10 columns-1 gap-6 sm:columns-2 [&>li]:mb-6">
+        <motion.ul layout className="mt-10 flex flex-wrap justify-center gap-6">
           <AnimatePresence mode="popLayout">
             {shown.map((a) => (
               <motion.li
@@ -53,18 +53,23 @@ export default function Gallery() {
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.9 }}
-                className="break-inside-avoid"
+                className="w-full sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]"
               >
                 <button onClick={() => setOpen(a.slug)} className="group block w-full text-left" aria-label={`Open ${a.title}`}>
-                  <motion.img
-                    layoutId={`art-${a.slug}`}
-                    src={art(a.slug)}
-                    width={a.w}
-                    height={a.h}
-                    alt={a.title}
-                    loading="lazy"
-                    className="w-full rounded-2xl border-8 border-white shadow-lg transition-shadow group-hover:shadow-2xl"
-                  />
+                  {/* same-size white mat for every piece, whole artwork always visible */}
+                  <span className="relative block aspect-square rounded-2xl bg-white shadow-md ring-1 ring-forest/10 transition-shadow group-hover:shadow-xl">
+                    <span className="absolute inset-5 flex items-center justify-center">
+                      <motion.img
+                        layoutId={`art-${a.slug}`}
+                        src={art(a.slug)}
+                        width={a.w}
+                        height={a.h}
+                        alt={a.title}
+                        loading="lazy"
+                        className="h-auto max-h-full w-auto max-w-full shadow-md ring-1 ring-forest/10"
+                      />
+                    </span>
+                  </span>
                   <span className="mt-3 flex items-baseline justify-between">
                     <span className="font-display text-lg font-bold text-forest">{a.title}</span>
                     <span className="font-hand text-xl text-primary">{a.medium}</span>
@@ -82,7 +87,7 @@ export default function Gallery() {
             role="dialog"
             aria-modal="true"
             aria-label={current.title}
-            className="fixed inset-0 z-50 grid place-items-center bg-forest/90 p-4 backdrop-blur-sm"
+            className="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-forest/90 p-4 backdrop-blur-sm"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -95,7 +100,7 @@ export default function Gallery() {
               sizes="90vw"
               alt={current.title}
               style={{ aspectRatio: `${current.w}/${current.h}`, width: `min(100%, calc(80vh * ${current.w / current.h}))` }}
-              className="rounded-xl border-8 border-white"
+              className="shadow-[0_0_0_8px_white]"
               onClick={(e) => e.stopPropagation()}
             />
             <p className="mt-3 font-hand text-2xl text-paper">

@@ -97,16 +97,16 @@ export const classes: {
 export type Medium = 'Painting' | 'Oil pastels' | 'Pencil shading' | 'Colour pencils'
 
 export const artworks: { slug: string; title: string; medium: Medium; w: number; h: number }[] = [
-  { slug: 'deer-watercolour', title: 'Stained-glass deer', medium: 'Painting', w: 1420, h: 1020 },
-  { slug: 'sunrise-river-watercolour', title: 'Sunrise over the river', medium: 'Painting', w: 1132, h: 1600 },
-  { slug: 'autumn-trees-oil-pastel', title: 'Autumn road', medium: 'Oil pastels', w: 1600, h: 1086 },
-  { slug: 'lake-cottage-oil-pastel', title: 'Cottage by the lake', medium: 'Oil pastels', w: 1600, h: 1160 },
-  { slug: 'magnolia-vase-colour-pencil', title: 'Magnolias in a vase', medium: 'Colour pencils', w: 968, h: 1308 },
-  { slug: 'owl-pencil-shading', title: 'Wise owl', medium: 'Pencil shading', w: 1228, h: 1600 },
-  { slug: 'butterfly-meadow-colour-pencil', title: 'Butterfly meadow', medium: 'Colour pencils', w: 996, h: 1369 },
-  { slug: 'pagoda-blossoms-pencil-shading', title: 'Pagoda in blossom', medium: 'Pencil shading', w: 966, h: 1341 },
-  { slug: 'garden-bridge-colour-pencil', title: 'Garden bridge', medium: 'Colour pencils', w: 981, h: 1351 },
-  { slug: 'tulips-pencil-shading', title: 'Tulips in glass', medium: 'Pencil shading', w: 1435, h: 1036 },
+  { slug: 'deer-watercolour', title: 'Stained-glass deer', medium: 'Painting', w: 1343, h: 1000 },
+  { slug: 'sunrise-river-watercolour', title: 'Sunrise over the river', medium: 'Painting', w: 1111, h: 1533 },
+  { slug: 'autumn-trees-oil-pastel', title: 'Autumn road', medium: 'Oil pastels', w: 1534, h: 1043 },
+  { slug: 'lake-cottage-oil-pastel', title: 'Cottage by the lake', medium: 'Oil pastels', w: 1566, h: 1102 },
+  { slug: 'magnolia-vase-colour-pencil', title: 'Magnolias in a vase', medium: 'Colour pencils', w: 835, h: 1135 },
+  { slug: 'owl-pencil-shading', title: 'Wise owl', medium: 'Pencil shading', w: 1039, h: 1439 },
+  { slug: 'butterfly-meadow-colour-pencil', title: 'Butterfly meadow', medium: 'Colour pencils', w: 850, h: 1164 },
+  { slug: 'pagoda-blossoms-pencil-shading', title: 'Pagoda in blossom', medium: 'Pencil shading', w: 870, h: 1198 },
+  { slug: 'garden-bridge-colour-pencil', title: 'Garden bridge', medium: 'Colour pencils', w: 868, h: 1195 },
+  { slug: 'tulips-pencil-shading', title: 'Tulips in glass', medium: 'Pencil shading', w: 1276, h: 909 },
 ]
 export const art = (slug: string, w: 800 | 1600 = 800) => `/art/${slug}-${w}.webp`
 

@@ -171,7 +171,7 @@ function Footer() {
               Instagram
             </a>
           )}
-          <p>Payments: bank transfer & UPI</p>
+          <p>Payments: Bank transfer & UPI</p>
         </div>
       </div>
       <div className="border-t border-leaf/20 px-5 py-5 text-center text-sm">
